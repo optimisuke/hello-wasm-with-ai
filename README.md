@@ -2,6 +2,16 @@
 
 WebAssembly を学ぶための実践的なチュートリアル集です。3 つの異なるアプローチで、WebAssembly の基礎から実践まで段階的に学べます。
 
+**📦 リポジトリ**:
+https://github.com/optimisuke/hello-wasm-with-ai
+
+すべてのサンプルコードは上記リポジトリで公開しています。クローンして手元で試してみてください。
+
+```bash
+git clone https://github.com/optimisuke/hello-wasm-with-ai.git
+cd hello-wasm-with-ai
+```
+
 ## 1. はじめに
 
 ### WebAssembly とは何か
@@ -20,7 +30,7 @@ WebAssembly（WASM）は、ブラウザで高速に動作するバイナリ形�
 このリポジトリでは、3 つの異なるアプローチで WebAssembly を体験できます：
 
 1. **WAT（WebAssembly Text Format）** - WebAssembly の基本を理解する
-2. **Rust + wasm-pack** - 実際のプロジェクトで使える実践的な方法
+2. **Rust + wasm-pack** - ブラウザ上で WebAssembly を動かす実践的な方法
 3. **WASI** - ブラウザ外で WebAssembly を動かす
 
 ## 2. WebAssembly の基礎知識
@@ -44,7 +54,7 @@ WebAssembly には大きく 2 つの実行環境があります：
 
 ### WAT とは
 
-WAT（WebAssembly Text Format）は、WebAssembly のテキスト表現です。テキストで WebAssembly の処理を直接記載できます。
+WAT（WebAssembly Text Format）は、WebAssembly のテキスト表現です。テキストで WebAssembly の処理を記載できます。
 
 ### 実装の流れ
 
@@ -172,7 +182,7 @@ pub fn greet(name: &str) {
 
 ### WASI とは何か
 
-WASI（WebAssembly System Interface）は、WebAssembly をブラウザの外で実行するための標準インターフェースです。ファイルシステム、ネットワーク、環境変数などのシステムリソースにアクセスできます。
+WASI（WebAssembly System Interface）は、WebAssembly をブラウザの外で実行するための標準インターフェースです。ファイルシステム、ネットワークなどのシステムリソースにアクセスできます。
 
 ### ブラウザ版 WASM との違い
 
@@ -226,14 +236,14 @@ fn main() {
 
 ## 6. 3 つのアプローチの比較
 
-| 項目                | WAT              | Rust + wasm-pack     | WASI                |
-| ------------------- | ---------------- | -------------------- | ------------------- |
-| **実行環境**        | ブラウザ         | ブラウザ             | コマンドライン      |
-| **言語**            | WAT              | Rust                 | Rust                |
-| **ツール**          | wabt (wat2wasm)  | wasm-pack            | wasmtime, cargo     |
-| **学習目的**        | WASM の内部理解  | 実践的な Web 開発    | サーバーサイド WASM |
-| **ユースケース**    | 教育             | SPA の一部、計算処理 | CLI、プラグイン     |
-| **JavaScript 連携** | 手動（低レベル） | 自動（高レベル）     | なし                |
+| 項目                | WAT              | Rust + wasm-pack           | WASI                |
+| ------------------- | ---------------- | -------------------------- | ------------------- |
+| **実行環境**        | ブラウザ         | ブラウザ                   | コマンドライン      |
+| **言語**            | WAT              | Rust                       | Rust                |
+| **ツール**          | wabt (wat2wasm)  | wasm-pack                  | wasmtime, cargo     |
+| **学習目的**        | WASM の内部理解  | 実践的な Web 開発          | サーバーサイド WASM |
+| **ユースケース**    | 教育             | ブラウザでの高度な計算処理 | CLI、プラグイン     |
+| **JavaScript 連携** | 手動（低レベル） | 自動（高レベル）           | なし                |
 
 ### どれから始めるべきか
 
