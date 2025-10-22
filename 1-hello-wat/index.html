@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Hello WAT</title>
+</head>
+<body>
+    <h1>WebAssembly Text Format Hello World</h1>
+    <button id="btn">Say Hello</button>
+    <div id="output"></div>
+
+    <script>
+        async function loadWasm() {
+            // インポートオブジェクトを定義
+            const importObject = {
+                console: {
+                    log: function(offset) {
+                        const memory = wasmInstance.exports.memory;
+                        const bytes = new Uint8Array(memory.buffer, offset, 12);
+                        const text = new TextDecoder('utf-8').decode(bytes);
+                        document.getElementById('output').textContent = text;
+                        console.log(text);
+                    }
+                }
+            };
+
+            // hello.wasmファイルを読み込み
+            const response = await fetch('hello.wasm');
+            const buffer = await response.arrayBuffer();
+
+            // WASMをインスタンス化
+            const { instance } = await WebAssembly.instantiate(buffer, importObject);
+            window.wasmInstance = instance;
+
+            // ボタンにイベントリスナーを追加
+            document.getElementById('btn').addEventListener('click', () => {
+                instance.exports.greet();
+            });
+        }
+
+        loadWasm();
+    </script>
+</body>
+</html>

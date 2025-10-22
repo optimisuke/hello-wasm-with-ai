@@ -1,0 +1,5 @@
+# WebAssembly バイナリ
+*.wasm
+
+# macOS
+.DS_Store

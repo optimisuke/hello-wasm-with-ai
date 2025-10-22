@@ -90,7 +90,7 @@ graph LR
 - ✅ JavaScript 連携の基礎が学べる
 - ✅ 最小限のツールで動作確認できる
 
-**→ 詳細は [1-hello-wat](1-hello-wat/) へ**
+**→ 詳細は [1-hello-wat](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/1-hello-wat) へ**
 
 ## 4. アプローチ 2：Rust + wasm-pack - 実践的な開発
 
@@ -166,7 +166,7 @@ pub fn greet(name: &str) {
 - ✅ 複雑なデータ構造の扱い方
 - ✅ モダンなツールチェーンの活用
 
-**→ 詳細は [2-hello-rust](2-hello-rust/) へ**
+**→ 詳細は [2-hello-rust](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/2-hello-rust) へ**
 
 ## 5. アプローチ 3：WASI - ブラウザの外へ
 
@@ -222,7 +222,7 @@ fn main() {
 - ✅ サーバーサイドアプリケーションの可能性
 - ✅ ポータブルなバイナリの作成
 
-**→ 詳細は [3-hello-wasi](3-hello-wasi/) へ**
+**→ 詳細は [3-hello-wasi](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/3-hello-wasi) へ**
 
 ## 6. 3 つのアプローチの比較
 
@@ -239,17 +239,17 @@ fn main() {
 
 **🎯 推奨学習順序**:
 
-1. **まずは [1-hello-wat](1-hello-wat/)**
+1. **まずは [1-hello-wat](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/1-hello-wat)**
 
    - WebAssembly の基本概念を理解
    - メモリやインポート/エクスポートの仕組みを学ぶ
 
-2. **次に [2-hello-rust](2-hello-rust/)**
+2. **次に [2-hello-rust](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/2-hello-rust)**
 
    - 実践的なツールチェーンに慣れる
    - 実際のプロジェクトで使える知識を習得
 
-3. **最後に [3-hello-wasi](3-hello-wasi/)**
+3. **最後に [3-hello-wasi](https://github.com/optimisuke/hello-wasm-with-ai/tree/main/3-hello-wasi)**
    - WebAssembly の可能性を広げる
    - サーバーサイド活用を検討
 
